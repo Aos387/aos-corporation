@@ -1,107 +1,203 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AOS Corporation</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="AOS BlackWeb: corporación tecnológica // RMA (SAT). Desarrollo digital, reparaciones y compraventa de terminales.">
+  <title>AOS BlackWeb — Tecnología, SAT y Market</title>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="AOS BlackWeb — Tecnología, SAT y Market">
+  <meta property="og:description" content="Desarrollo de software, servicio técnico y compraventa de terminales para particulares y empresas.">
+  <link rel="icon" type="image/png" href="assets/images/favicon.png">
+  <script>(function(){var t='dark';try{t=localStorage.getItem('aos-theme')||'dark'}catch(e){}document.documentElement.dataset.theme=t==='light'?'light':'dark'})()</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/loader.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/corporate.css">
+  <noscript><style>.boot-screen{display:none!important}body.is-loading{overflow:auto}</style></noscript>
+  <script src="js/theme.js" defer></script>
+  <script src="js/net.js" defer></script>
+  <script src="js/loader.js" defer></script>
+  <script src="js/scramble.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/send.js" defer></script>
+  <script src="js/main.js" defer></script>
 </head>
-
-<body>
-
-<header class="header">
-    <div class="header-text">
-        <h1 data-hack>AOS BlackWeb</h1>
-        <p data-hack>
-            Corporación tecnológica y automotriz especializada en
-            desarrollo tecnológico, reparaciones y soluciones avanzadas
-        </p>
+<body class="is-loading">
+  <canvas id="netBg" aria-hidden="true"></canvas>
+  <div class="boot-screen" id="bootScreen" aria-label="Cargando AOS BlackWeb">
+    <button class="theme-toggle boot-theme" type="button" data-theme-toggle aria-label="Cambiar a modo claro"><span class="theme-icon">☀</span><span class="theme-label">CLARO</span></button>
+    <div class="boot-center" id="bootCenter">
+      <div class="boot-logo-wrap">
+        <canvas class="boot-canvas" id="bootCanvas" width="630" height="644" role="img" aria-label="Logotipo AOS"></canvas>
+      </div>
+      <div class="boot-brand">Aos<span>Techs</span></div>
+      <div class="boot-status" id="bootStatus">CARGANDO</div>
+      <button class="button button-primary boot-enter" id="bootEnter" type="button">VER <span>→</span></button>
     </div>
+    <div class="boot-corner boot-corner-left">AOS BLACKWEB</div>
+    <div class="boot-corner boot-corner-right">TECNOLOGÍA · SERVICIO SAT · MARKET</div>
+  </div>
 
-    <div class="header-image">
-        <img src="images/logo.png" alt="Logo AOS">
-    </div>
-</header>
-
-<main class="main-content">
-
-<section class="section">
-    <h2 class="hack-text" data-speed="40">AOS Meca</h2>
-
-    <div class="section-block" data-hack>
-        <strong>Servicios mecánicos avanzados</strong>
-        <p>Mantenimiento, reparaciones y repros.</p>
-    </div>
-
-    <div class="section-block" data-hack>
-        <strong>Automoción y alto rendimiento</strong>
-        <p>Preparaciones y diagnósticos profesionales.</p>
-    </div>
-
-    <div class="section-block" data-hack>
-        <strong>Consultoría técnica</strong>
-        <p>Asesoramiento técnico especializado.</p>
-    </div>
-</section>
-
-<section class="section">
-   <h2 class="hack-text" data-speed="45">AOS Techs</h2>
-
-   <div class="section-block featured-tech">
-    <a href="craking-by-aos.html">
-        <h3 class="hack-text" data-speed="13">craking by aos</h3>
-        <p class="hack-text" data-speed="2">
-            Hacking ético, documentos y recursos técnicos.
-        </p>
+  <header class="site-header" id="siteHeader">
+    <a class="brand-lockup" href="#home" aria-label="AOS BlackWeb, inicio">
+      <span class="brand-mark"><img src="assets/images/aos-logo.png" alt=""></span>
+      <span class="brand-name">AOS <b>BlackWeb</b><small>TECNOLOGÍA · SERVICIO SAT · MARKET</small></span>
     </a>
-</div>
-    <div class="section-block" data-hack>
-        <h3 class="hack-text" data-speed="13">Desarrollo tecnológico y web</h3>
-<p class="hack-text" data-speed="2">Diseño y desarrollo de soluciones digitales.
-</p>
-    </div>
+    <nav class="top-nav" aria-label="Navegación principal">
+      <a href="#techs">AOS Techs</a>
+      <a href="#sat">AOS SAT</a>
+      <a href="#market">AOS Market</a>
+      <a href="#software">Software</a>
+      <a class="nav-contact" href="#contact">Contacto</a>
+    </nav>
+    <a class="header-contact" href="#contact">CONTACTO <span>↗</span></a>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar a modo claro"><span class="theme-icon">☀</span><span class="theme-label">CLARO</span></button>
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+  </header>
 
-   <div class="section-block">
+  <main id="mainContent">
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> GRUPO TECNOLÓGICO <span class="eyebrow-line"></span> ESPAÑA</div>
+        <h1 class="hero-title glitch-text" data-text="AOS BlackWeb">AOS BlackWeb</h1>
+        <p class="hero-description">Corporación tecnológica // RMA (SAT). Desarrollo de software, reparación de dispositivos y compraventa de terminales para particulares y empresas, con un trato profesional y presupuestos claros.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#divisions">VER SERVICIOS <span>↘</span></a>
+          <a class="button button-ghost" href="#contact">CONTACTAR <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <img src="assets/images/aos-logo.png" alt="" class="hero-emblem">
+      </div>
+      <div class="hero-bottomline"><span>DESARROLLO · REPARACIÓN · COMPRAVENTA</span><span>DESCUBRIR <b>↓</b></span></div>
+    </section>
 
-    <a href="tidifactu.html">
+    <section class="intro-strip section-shell" id="divisions">
+      <div><span class="section-index">01 — NUESTRAS DIVISIONES</span><h2 class="section-heading glitch-text" data-text="Tres divisiones. Una visión.">Tres divisiones. Una visión.</h2></div>
+    </section>
 
-        <h3 class="hack-text" data-speed="13">
-            Venta de software y hardware
-        </h3>
+    <section class="division-grid section-shell">
+      <article class="division-card tech-card" id="techs">
+        <div class="card-topline"><span>DIVISIÓN 01 / DIGITAL</span></div>
+        <h2 class="division-title glitch-text" data-text="AOS TECHS">DESARROLLO TECNOLÓGICO</h2>
+        <p class="division-lead">AOS Techs: desarrollo de software, páginas web y soluciones digitales a medida para empresas y profesionales.</p>
+        <div class="service-list">
+          <a class="service-row" href="aos-techs.html#web"><span class="service-number">01</span><span><b>Desarrollo web</b><small>Páginas corporativas y tiendas online. Desde 290 €.</small></span><i>→</i></a>
+          <a class="service-row" href="aos-techs.html#apps"><span class="service-number">02</span><span><b>Aplicaciones a medida</b><small>Software adaptado a su proceso. Desde 1.500 €.</small></span><i>→</i></a>
+          <a class="service-row" href="#software"><span class="service-number">03</span><span><b>Software propio</b><small>TidiFactu, disponible en Microsoft Store.</small></span><i>↓</i></a>
+          <a class="service-row" href="aos-techs.html#digital"><span class="service-number">04</span><span><b>Soluciones digitales</b><small>Automatización, mantenimiento web y soporte.</small></span><i>→</i></a>
+        </div>
+        <div class="card-footer"><span>AOS TECHS — DESARROLLO DIGITAL</span><a href="aos-techs.html">SERVICIOS Y PRECIOS ↗</a></div>
+      </article>
 
-        <p class="hack-text" data-speed="2">
-            Distribución de tecnología profesional y acceso a TidiFactu.
-        </p>
+      <article class="division-card sat-card" id="sat">
+        <div class="card-topline"><span>DIVISIÓN 02 / SERVICIO TÉCNICO</span></div>
+        <h2 class="division-title glitch-text" data-text="AOS SAT">SERVICIO SAT</h2>
+        <p class="division-lead">Servicio de asistencia técnica (SAT): reparación y mantenimiento de móviles, ordenadores y videoconsolas, con presupuesto claro.</p>
+        <div class="service-list">
+          <a class="service-row" href="reparacion-moviles.html"><span class="service-number">01</span><span><b>Reparación de móviles</b><small>Consulte el precio por marca y modelo.</small></span><i>→</i></a>
+          <a class="service-row" href="reparacion-ordenadores.html"><span class="service-number">02</span><span><b>Reparación de ordenadores</b><small>Portátil, torre o Mac. Presupuesto personalizado.</small></span><i>→</i></a>
+          <a class="service-row" href="mantenimiento.html"><span class="service-number">03</span><span><b>Mantenimiento</b><small>Ordenadores, videoconsolas y móviles.</small></span><i>→</i></a>
+        </div>
+        <div class="card-footer"><span>SERVICIO SAT — REPARACIÓN Y MANTENIMIENTO</span><a href="reparacion-moviles.html">REPARAR UN MÓVIL ↗</a></div>
+      </article>
 
-    </a>
+      <article class="division-card market-card" id="market">
+        <div class="card-topline"><span>DIVISIÓN 03 / COMERCIO DE TERMINALES</span></div>
+        <h2 class="division-title glitch-text" data-text="AOS MARKET">AOS MARKET</h2>
+        <p class="division-lead">AOS Market: compra, venta y tasación de terminales con una gestión transparente y personalizada.</p>
+        <div class="service-list">
+          <button class="service-row" data-service="buy-phone"><span class="service-number">01</span><span><b>Comprar un móvil</b><small>Consulte los terminales disponibles.</small></span><i>↗</i></button>
+          <button class="service-row" data-service="sell-phone"><span class="service-number">02</span><span><b>Vender un móvil</b><small>Indíquenos qué dispositivo desea vender.</small></span><i>↗</i></button>
+          <button class="service-row" data-service="valuation"><span class="service-number">03</span><span><b>Solicitar tasación</b><small>Facilite los datos del terminal y reciba una oferta.</small></span><i>↗</i></button>
+        </div>
+        <div class="card-footer"><span>AOS MARKET — COMPRA & VENDE</span><a href="#contact">CONSULTAR TERMINALES ↗</a></div>
+      </article>
+    </section>
 
-</div>
+    <section class="software-section section-shell" id="software">
+      <div class="section-kicker">AOS TECHS / SOFTWARE PROPIO</div>
+      <div class="software-heading">
+        <div><span class="section-index">02 — PRODUCTOS</span><h2 class="section-heading glitch-text" data-text="Software propio.">Software propio.</h2></div>
+        <p>Aplicaciones y herramientas desarrolladas por AOS. TidiFactu ya está disponible en Microsoft Store y seguiremos incorporando nuevos lanzamientos.</p>
+      </div>
+      <article class="product-feature">
+        <div class="product-art">
+          <img class="product-icon" src="https://store-images.s-microsoft.com/image/apps.46057.13618476593405313.e56f0534-019d-40d5-a003-3ed6492e1d04.b45db033-3b58-4fba-b49d-af54c42ddcf7" alt="Icono de TidiFactu" width="170" height="170" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+          <div class="product-mark" hidden>TIDI<span>FACTU</span></div>
+          <span class="art-coordinate">MICROSOFT STORE</span>
+        </div>
+        <div class="product-info"><span class="product-status is-live"><i></i> DISPONIBLE EN MICROSOFT STORE</span><h3>TidiFactu</h3><p>Aplicación de escritorio para Windows que simplifica la administración, la facturación y la gestión diaria. Una interfaz clara para organizar la información de su negocio en un único programa.</p><div class="product-tags"><span>WINDOWS</span><span>ESCRITORIO</span><span>FACTURACIÓN</span><span>GESTIÓN</span></div><a class="button button-primary store-link" href="https://apps.microsoft.com/detail/9NHVP1R07CV6?hl=es-ES&gl=ES" target="_blank" rel="noopener">DESCARGAR EN MICROSOFT STORE <span>↗</span></a></div>
+      </article>
+      <article class="product-upcoming">
+        <div><span class="product-status"><i></i> EN DESARROLLO</span><h3>TidiSat</h3></div>
+        <p>Nuevo proyecto de AOS Corporation actualmente en desarrollo. Más información próximamente.</p>
+        <span class="coming-soon">PRÓXIMAMENTE</span>
+      </article>
+    </section>
 
-    <div class="section-block">
-        <a href="reparacion-equipos.html" data-hack>
-            <h3 class="hack-text" data-speed="15">Reparación de equipos</h3>
-<p class="hack-text" data-speed="3">Móviles, ordenadores y TODO SOBRE IPHONE.</p>
-        </a>
-    </div>
+    <section class="process-section section-shell">
+      <div><span class="section-index">03 — CÓMO TRABAJAMOS</span><h2 class="section-heading glitch-text" data-text="Un proceso claro, de principio a fin.">Un proceso claro, de principio a fin.</h2></div>
+      <div class="process-grid">
+        <div><span>01</span><h3>Consulta</h3><p>Nos explica qué necesita y qué resultado espera.</p></div>
+        <div><span>02</span><h3>Valoración</h3><p>Analizamos su solicitud y proponemos la solución adecuada.</p></div>
+        <div><span>03</span><h3>Presupuesto</h3><p>Le presentamos una propuesta clara antes de empezar.</p></div>
+        <div><span>04</span><h3>Ejecución</h3><p>Realizamos el servicio acordado en las condiciones pactadas.</p></div>
+      </div>
+    </section>
 
-    <div class="section-block" data-hack>
-        <h3 class="hack-text" data-speed="15">Asesoría tecnológica</h3>
-<p class="hack-text" data-speed="5">Consultoría para consumidores.</p>
-    </div>
-</section>
+    <section class="contact-section section-shell" id="contact">
+      <div class="contact-copy"><span class="section-index">04 — CONTACTO</span><h2 class="section-heading glitch-text" data-text="Hablemos de su proyecto.">Hablemos de su proyecto.</h2><p>Cuéntenos qué necesita y le responderemos con una propuesta personalizada, por correo electrónico o por WhatsApp.</p></div>
+      <button class="button button-primary contact-cta" data-service="general">SOLICITAR PRESUPUESTO <span>↗</span></button>
+    </section>
+  </main>
 
-</main>
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#home">AOS<span> BLACKWEB</span></a>
+    <span>TECNOLOGÍA · SERVICIO SAT · MARKET</span>
+    <span>© <span id="currentYear"></span> AOS CORPORATION. TODOS LOS DERECHOS RESERVADOS.</span>
+    <a class="footer-github" href="https://github.com/aos387" target="_blank" rel="noopener">GITHUB / AOS387 <span>↗</span></a>
+  </footer>
 
-<footer class="footer">
-    <p data-hack>📧 contacto@aoscorp.com | 📞 +34 632 18 00 91</p>
-
-    <div class="socials">
-        <a href="#" data-hack>Instagram</a>
-        <a href="#" data-hack>Discord</a>
-        <a href="#" data-hack>GitHub</a>
-    </div>
-</footer>
-
-<script src="script.js"></script>
+  <div class="modal-backdrop" id="requestModal" aria-hidden="true">
+    <section class="request-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Cerrar">×</button>
+      <div class="modal-kicker">AOS BLACKWEB · SOLICITUD</div>
+      <h2 id="modalTitle">Iniciar solicitud</h2>
+      <p id="modalDescription">Déjenos sus datos y le responderemos por correo electrónico o por WhatsApp.</p>
+      <form id="requestForm" novalidate>
+        <input type="hidden" id="requestType" name="requestType">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label>Nombre <input name="name" autocomplete="name" required placeholder="Su nombre"></label>
+        <label>Correo electrónico <input name="email" type="email" autocomplete="email" placeholder="correo@ejemplo.com"></label>
+        <label>Teléfono / WhatsApp <input name="phone" type="tel" autocomplete="tel" placeholder="+34 ..."></label>
+        <p class="form-hint">Indique al menos un correo electrónico o un teléfono para poder responderle.</p>
+        <label id="deviceLabel">Detalles de la solicitud <textarea name="details" rows="4" required placeholder="Describa brevemente lo que necesita…"></textarea></label>
+        <div class="modal-actions">
+          <button class="button button-primary" type="submit" id="sendMail">ENVIAR SOLICITUD <span>↗</span></button>
+          <button class="button button-ghost" type="button" id="sendWa">POR WHATSAPP <span>↗</span></button>
+          <button class="button button-ghost" type="button" id="modalCancel">CANCELAR</button>
+        </div>
+      </form>
+      <div class="form-result" id="formResult" hidden>
+        <strong id="resultTitle">Solicitud enviada.</strong>
+        <p id="resultText"></p>
+        <p class="form-hint" id="resultDetail" hidden></p>
+        <div class="modal-actions">
+          <a class="button button-primary" id="resultWa" href="#" target="_blank" rel="noopener">ABRIR WHATSAPP <span>↗</span></a>
+          <a class="button button-ghost" id="resultMail" href="#" hidden>ENVIAR POR CORREO <span>↗</span></a>
+          <button class="button button-ghost" type="button" id="resultClose">CERRAR</button>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

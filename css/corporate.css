@@ -1,0 +1,101 @@
+/* =====================  CAPA CORPORATIVA: tipografía y detalles  =====================
+   Se carga al final y solo afina: textos corridos en sans (más legibles), etiquetas en mono,
+   tamaños algo mayores y pequeños detalles de acabado. */
+body{font-size:15px;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+/* ---- marca y navegación ---- */
+.brand-name{font:700 18px var(--sans);letter-spacing:-.4px}
+.brand-name b{font-weight:400;color:var(--soft)}
+.brand-name small{font:500 9px var(--mono);letter-spacing:1.5px;margin-top:5px}
+.top-nav{gap:36px}
+.top-nav a,.header-contact{font:500 13.5px var(--sans);letter-spacing:.1px}
+.header-contact{padding:11px 18px;font-weight:600}
+.theme-toggle{font:600 10.5px var(--mono)}
+/* ---- portada ---- */
+.eyebrow,.section-index,.section-kicker{font:600 11px var(--mono);letter-spacing:1.6px}
+.hero{padding-top:70px}
+.hero-title{letter-spacing:-5px}
+.hero-description{font:400 18px/1.7 var(--sans);color:var(--soft);max-width:560px}
+.button{font:600 12px var(--sans);letter-spacing:1.2px;text-transform:uppercase;padding:16px 22px}
+.hero-bottomline{font:500 11px var(--mono);letter-spacing:1.4px}
+.intro-strip{padding:96px 0 40px}
+.section-heading{letter-spacing:-2px}
+.intro-strip>p,.software-heading>p,.contact-copy>p,.techs-head p{font:400 15px/1.7 var(--sans);color:var(--muted);max-width:520px}
+/* ---- áreas ---- */
+.division-card{padding:30px 28px 24px;overflow:hidden}
+.division-card:before{content:"";position:absolute;left:0;top:0;height:2px;width:0;background:var(--blue);transition:width .45s ease}
+.division-card:hover:before{width:100%}
+.card-topline{font:600 10.5px var(--mono);letter-spacing:1.4px}
+.division-title{font-size:34px;letter-spacing:-1.6px;margin:0 0 12px}
+.division-lead{font:400 15px/1.65 var(--sans);color:var(--soft);min-height:74px;margin:0 0 26px}
+.service-row{padding:18px 6px;transition:background .25s}
+.service-row:hover{background:linear-gradient(90deg,rgba(var(--blue-rgb),.06),transparent)}
+.service-row b{font:600 15.5px var(--sans);letter-spacing:-.2px}
+.service-row small{font:400 13px/1.55 var(--sans);color:var(--muted);margin-top:4px}
+.service-number{font:500 11px var(--mono)}
+.card-footer{font:500 10.5px var(--mono);letter-spacing:.8px;padding-top:20px}
+/* ---- producto ---- */
+.software-section{padding:96px 0 120px}
+.product-info p{font:400 15px/1.8 var(--sans)}
+.product-status{font:600 10.5px var(--mono)}
+.product-tags span{font:500 10px var(--mono);padding:8px 11px}
+.product-upcoming p{font:400 14px/1.7 var(--sans)}
+/* ---- proceso y contacto ---- */
+.process-section{padding:96px 0 110px}
+.process-grid>div{padding:30px 28px}
+.process-grid h3{font-size:19px}
+.process-grid p{font:400 14px/1.7 var(--sans)}
+.contact-section{padding:72px 0 90px}
+.contact-copy>p{font:400 16px/1.7 var(--sans);max-width:540px}
+/* ---- pie ---- */
+.site-footer{font:500 11px var(--mono);letter-spacing:.8px}
+.footer-brand{font:700 17px var(--sans);letter-spacing:-.3px}
+.footer-brand span{font-weight:400}
+/* ---- modal ---- */
+.modal-kicker{font:600 10.5px var(--mono);letter-spacing:1.4px}
+.request-modal h2{font-size:28px;letter-spacing:-1.2px}
+.request-modal>p,.form-result p{font:400 14px/1.7 var(--sans)}
+.request-modal label{font:500 12.5px var(--sans)}
+.request-modal input,.request-modal textarea{font:400 14px var(--sans);padding:13px 14px}
+.form-hint,.form-note{font:400 12.5px/1.6 var(--sans)}
+.toast{font:500 13px var(--sans)}
+/* ---- intro ---- */
+.boot-brand{font:700 26px var(--sans);letter-spacing:-.8px}
+.boot-brand span{font-weight:400}
+.boot-status{font:500 11px var(--mono);letter-spacing:1.6px}
+.boot-corner{font:500 10px var(--mono)}
+/* ---- subpáginas ---- */
+.crumb{font:600 11px var(--mono)}
+.page-lead{font:400 17px/1.7 var(--sans);max-width:660px;color:var(--soft)}
+.stepper button{font:600 11px var(--mono)}
+.wz-sub{font:400 14.5px/1.7 var(--sans);max-width:680px}
+.ctx{font:500 13px var(--sans)}
+.link-cta{font:600 13px var(--sans)}
+.opt b{font-size:17px}
+.opt small{font:400 12.5px/1.55 var(--sans)}
+.opt .price{font:600 13.5px var(--mono)}
+.opt .price em{font:500 10.5px var(--mono)}
+.model-btn{font:500 13px var(--sans);padding:14px 15px}
+.model-search{font:400 15px var(--sans)}
+.model-group h4{font:600 11px var(--mono)}
+.no-results,.wz-escape,.wz-note{font:400 13.5px/1.7 var(--sans)}
+.wz-total small{font:600 10px var(--mono)}
+.review-card dl,.review-cta p{font:400 14px/1.7 var(--sans)}
+.review-card h3,.pc-kicker{font:600 10.5px var(--mono)}
+.chip{font:500 13px var(--sans)}
+.extra-box label{font:600 11px var(--mono)}
+.extra-box input[type=text]{font:400 15px var(--sans)}
+.subnav a{font:600 11px var(--mono)}
+.price-card p{font:400 14px/1.7 var(--sans)}
+.price-card ul{font:400 13.5px/1.55 var(--sans)}
+.pc-price em,.pc-price span{font:500 11px var(--mono)}
+.cta-band p{font:400 15px/1.7 var(--sans)}
+.fine{font:400 12.5px/1.7 var(--sans)}
+@media(max-width:760px){
+  .hero-title{letter-spacing:-3px}.hero-description{font-size:16.5px}
+  .division-card{padding:26px 20px 20px}.division-lead{min-height:0}
+  .page-lead{font-size:16px}
+}
+/* ---- blindaje contra desbordes y esquinas de la intro en móvil ---- */
+html,body{overflow-x:clip}
+.hero-title,.page-title,.section-heading{overflow-wrap:break-word}
+@media(max-width:760px){.boot-corner-right{display:none}.boot-corner-left{left:50%;transform:translateX(-50%);right:auto}}

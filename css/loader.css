@@ -1,0 +1,24 @@
+/* ===== INTRO / BOOT ===== */
+body.is-loading{overflow:hidden}
+.boot-screen{position:fixed;inset:0;z-index:100;display:grid;place-items:center;overflow:hidden;isolation:isolate}
+.boot-center{position:relative;width:min(380px,84vw);display:flex;align-items:center;flex-direction:column}
+.boot-logo-wrap{position:relative;z-index:3;width:190px;aspect-ratio:315/322;will-change:transform}
+.boot-canvas{display:block;width:100%;height:100%;filter:var(--logo-filter)}
+.boot-brand{font:700 25px var(--mono);letter-spacing:-1.5px;margin-top:22px}
+.boot-brand span{opacity:.5}
+.boot-status{font:9px var(--mono);letter-spacing:2px;color:var(--muted);margin-top:14px;min-height:12px;text-align:center}
+.boot-enter{margin-top:30px;padding:17px 46px;font-size:13px;letter-spacing:5px;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .5s ease,transform .5s ease,background .25s,border-color .25s}
+.boot-enter span{font-size:16px;letter-spacing:0}
+.boot-center.is-ready .boot-enter{opacity:1;transform:none;pointer-events:auto;animation:boot-pulse 2.2s ease-out 1s infinite}
+.boot-center.is-ready .boot-enter:hover{animation:none}
+.boot-enter:focus-visible{outline-offset:7px}
+.boot-corner{position:absolute;bottom:24px;color:var(--muted);font:8px var(--mono);letter-spacing:1.3px;opacity:.8}
+.boot-corner span{opacity:.55;margin-left:12px}
+.boot-corner-left{left:28px}.boot-corner-right{right:28px}
+.boot-theme{position:absolute;top:22px;right:28px}
+/* salida: el velo se desvanece y el logo se acopla a la cabecera */
+.boot-screen.is-exiting{pointer-events:none}
+.boot-screen.is-exiting .boot-center>:not(.boot-logo-wrap),.boot-screen.is-exiting .boot-corner,.boot-screen.is-exiting .boot-theme{opacity:0;transition:opacity .25s ease}
+@keyframes boot-pulse{0%{box-shadow:0 0 0 0 rgba(var(--blue-rgb),.35)}100%{box-shadow:0 0 0 22px rgba(var(--blue-rgb),0)}}
+@media(max-width:760px){.boot-logo-wrap{width:150px}.boot-corner{font-size:7px}.boot-corner-left{left:14px}.boot-corner-right{right:14px}.boot-theme{top:14px;right:14px}.boot-enter{padding:16px 40px}}
+@media(prefers-reduced-motion:reduce){.boot-center.is-ready .boot-enter{animation:none}}
